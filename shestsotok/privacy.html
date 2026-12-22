@@ -19,7 +19,8 @@ h1{font-size:1.5em;color:#1d4d35}h2{font-size:1.15em;margin-top:1.6em;color:#1d4
 <ul>
 <li>рекламный идентификатор устройства;</li>
 <li>сведения об устройстве: модель, версия Android, язык, размер экрана, оператор связи;</li>
-<li>IP-адрес и определённое по нему примерное местоположение (страна, город);</li>
+<li>IP-адрес (нужен, чтобы доставить рекламу на устройство); местоположение по умолчанию не собирается, игра не запрашивает доступ к нему;</li>
+<li>из какого магазина установлена игра (сведения об источнике установки от Google Play или RuStore);</li>
 <li>сведения о показах рекламы и нажатиях на неё.</li>
 </ul>
 <p>Цель обработки — показ рекламы, подсчёт показов и защита от недобросовестных показов. Эти данные обрабатывает ООО «ЯНДЕКС» по своей политике конфиденциальности: <a href="https://yandex.ru/legal/confidential/">https://yandex.ru/legal/confidential/</a></p>
@@ -37,7 +38,7 @@ h1{font-size:1.5em;color:#1d4d35}h2{font-size:1.15em;margin-top:1.6em;color:#1d4
 <li>Если у вас есть вопрос о данных в этой игре, напишите на gbi.dostavka@mail.ru — ответим в течение 30 дней.</li>
 </ul>
 <h2>6. Разрешения</h2>
-<p>Игра использует только доступ к интернету и проверку состояния сети — они нужны для загрузки рекламы. Других разрешений игра не запрашивает. Без интернета игра работает полностью, только без рекламы.</p>
+<p>Разрешения игры: доступ к интернету и проверка состояния сети — они нужны для загрузки рекламы. Встроенный SDK рекламы Яндекса добавляет ещё два: доступ к рекламному идентификатору (com.google.android.gms.permission.AD_ID) и получение от Google Play сведений об источнике установки (Install Referrer); кроме того, он проверяет, установлены ли на устройстве Google Play и RuStore. Ни одно из этих разрешений не показывает игроку запрос и не даёт доступа к контактам, файлам, фото, камере, микрофону или местоположению. Без интернета игра работает полностью, только без рекламы.</p>
 <h2>7. Дети</h2>
 <p>Игра не предназначена для детей. Возрастная категория: в RuStore и AppGallery — 12+, в Google Play игра адресована пользователям от 13 лет. Игра сознательно не собирает данные детей.</p>
 <h2>8. Изменения политики</h2>
@@ -57,7 +58,8 @@ h1{font-size:1.5em;color:#1d4d35}h2{font-size:1.15em;margin-top:1.6em;color:#1d4
 <ul>
 <li>the device advertising ID;</li>
 <li>device information: model, Android version, language, screen size, mobile carrier;</li>
-<li>the IP address and the approximate location derived from it (country, city);</li>
+<li>the IP address (needed to deliver ads to the device); location is not collected by default, and the game does not request access to it;</li>
+<li>which store the game was installed from (install source information from Google Play or RuStore);</li>
 <li>information about ad impressions and taps.</li>
 </ul>
 <p>The purpose is to show ads, count impressions and prevent ad fraud. This data is processed by YANDEX LLC under its privacy policy: <a href="https://yandex.com/legal/confidential/">https://yandex.com/legal/confidential/</a></p>
@@ -75,7 +77,7 @@ h1{font-size:1.5em;color:#1d4d35}h2{font-size:1.15em;margin-top:1.6em;color:#1d4
 <li>For any question about data in this game, write to gbi.dostavka@mail.ru. We reply within 30 days.</li>
 </ul>
 <h2>6. Permissions</h2>
-<p>The game uses only internet access and network state — they are needed to load ads. It asks for no other permissions. Without an internet connection the game works fully, just without ads.</p>
+<p>The game&#x27;s permissions: internet access and network state, needed to load ads. The built-in Yandex ads SDK adds two more: access to the advertising ID (com.google.android.gms.permission.AD_ID) and receiving install source information from Google Play (Install Referrer); it also checks whether Google Play and RuStore are installed on the device. None of these permissions shows a request to the player or gives access to contacts, files, photos, the camera, the microphone or location. Without an internet connection the game works fully, just without ads.</p>
 <h2>7. Children</h2>
 <p>The game is not intended for children. Age rating: 12+ in RuStore and AppGallery; on Google Play the game is aimed at users aged 13 and over. The game does not knowingly collect children&#x27;s data.</p>
 <h2>8. Changes</h2>
